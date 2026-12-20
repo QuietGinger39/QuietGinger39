@@ -1,16 +1,13 @@
-## Hi there 👋
+# Howdy, I'm QuietGinger39
 
-<!--
-**QuietGinger39/QuietGinger39** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Android developer · Kotlin
 
-Here are some ideas to get you started:
+> Hi there. Freelance developer, Go & Docker enjoyer. Into reading papers. Native Finnish, fluent Mandarin. Writes JavaScript & React. 🚀
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- ⚡ I have a folder called misc that I never open.
+- Elixir
+- Java
+- Lua
+- HTML & CSS
+- Dart
+- Rust & WebAssembly
